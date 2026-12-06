@@ -1,0 +1,50 @@
+<section class="contents-page" id="contents-page" aria-label="Story index">
+  <header class="contents-header">
+    <a class="notebook-title" href="#robbie">
+      <h1>
+        The Positronic
+        <br />
+        <em>Notebook.</em>
+      </h1>
+    </a>
+    <button
+      id="close-menu"
+      class="mobile-only icon-button"
+      aria-label="Close story index"
+    >
+      ×
+    </button>
+    <p>Isaac Asimov · Robot stories</p>
+  </header>
+  <div class="contents-tools">
+    <label class="search">
+      <span id="search-icon"></span>
+      <input
+        id="search"
+        type="search"
+        placeholder="Find a story…"
+        autocomplete="off"
+        aria-label="Search stories"
+      />
+    </label>
+    <select id="collection" aria-label="Filter stories">
+      <option value="all">All stories</option>
+      <optgroup label="Reading progress">
+        <option value="reading">Currently reading</option>
+        <option value="read">Finished</option>
+        <option value="favorites">Favorites</option>
+      </optgroup>
+      <optgroup label="Collection">
+        <option>I, Robot</option>
+        <option>The Rest of the Robots</option>
+        <option>The Complete Robot</option>
+        <option>Later stories</option>
+      </optgroup>
+    </select>
+  </div>
+  <nav id="story-list" class="story-list" aria-label="Stories"></nav>
+  <footer class="contents-footer">
+    <span id="progress-count">0 / 37 read</span>
+    <button id="laws-button">The Three Laws</button>
+  </footer>
+</section>

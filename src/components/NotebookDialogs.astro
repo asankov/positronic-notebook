@@ -1,0 +1,107 @@
+<dialog id="modal">
+  <div class="modal-top">
+    <span>The Positronic Notebook</span>
+    <button id="close-modal" class="icon-button" aria-label="Close dialog">
+      ×
+    </button>
+  </div>
+  <div id="modal-content"></div>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<template id="laws-template">
+  <h2>The Three Laws</h2>
+  <p>
+    A quick reference to the principles at the heart of many of these stories,
+    in paraphrase.
+  </p>
+  <div class="law">
+    <span>First law · Protect</span>
+    <p>
+      A robot must keep humans safe, both through its actions and by intervening
+      when necessary.
+    </p>
+  </div>
+  <div class="law">
+    <span>Second law · Obey</span>
+    <p>
+      A robot follows human instructions, provided they are compatible with
+      human safety.
+    </p>
+  </div>
+  <div class="law">
+    <span>Third law · Preserve</span>
+    <p>
+      A robot protects its own existence when doing so is compatible with the
+      first two laws.
+    </p>
+  </div>
+  <p class="fine-print">
+    First explicitly introduced in “Runaround” (1942). Watch how Asimov tests
+    their boundaries.
+  </p>
+</template>
+<template id="about-template">
+  <h2>A place to think.</h2>
+  <p>
+    A personal companion to Isaac Asimov’s robot stories. Choose a story, mark
+    your progress, and make its page your own.
+  </p>
+  <p>
+    Your notes are saved automatically in this browser’s local storage. They
+    stay on this device and browser; clearing site data removes them. Use Backup
+    to keep a copy or move your notebook to another device.
+  </p>
+  <p class="fine-print">
+    The index covers 37 short stories: the 31 in <em>The Complete Robot</em>{" "}
+    plus six later stories. Collection groups avoid duplicates: “More from The
+    Complete Robot” lists its stories not already filed under <em>I, Robot</em>{" "}
+    or <em>The Rest of the Robots</em>. The list is grouped by collection, then
+    first-publication year; you can read in any order.
+  </p>
+  <p class="fine-print">
+    Bibliography:{" "}
+    <a
+      href="https://en.wikipedia.org/wiki/The_Complete_Robot"
+      target="_blank"
+      rel="noreferrer"
+    >
+      The Complete Robot contents
+    </a>{" "}
+    and{" "}
+    <a
+      href="https://www.asimovonline.com/oldsite/sf_fantasy_story_list.html"
+      target="_blank"
+      rel="noreferrer"
+    >
+      Isaac Asimov’s short fiction index
+    </a>
+    . An independent fan-made notebook. Contains no story texts.
+  </p>
+</template>
+<template id="backup-template">
+  <h2>Keep your notebook safe.</h2>
+  <p>
+    Download a backup of all your notes, favorites, and reading progress.
+    Restore it in any browser to bring your notebook along.
+  </p>
+  <div class="backup-summary" id="backup-summary"></div>
+  <div class="modal-actions">
+    <button class="primary-button" id="export-button">
+      Download backup
+    </button>
+    <button class="secondary-button" id="import-button">
+      Restore backup
+    </button>
+    <input
+      id="import-file"
+      type="file"
+      accept=".json,application/json"
+      class="file-input"
+      aria-label="Choose notebook backup"
+    />
+  </div>
+  <p class="fine-print">
+    Restoring replaces this notebook. You’ll be able to review the backup first.
+  </p>
+  <div id="import-preview"></div>
+</template>

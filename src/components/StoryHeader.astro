@@ -1,0 +1,32 @@
+<div class="story-header">
+  <div class="title-area">
+    <h2 id="story-title"></h2>
+    <p class="story-byline">
+      <span id="story-year"></span>
+      <span class="separator">/</span>
+      <span id="story-collection"></span>
+    </p>
+  </div>
+  <div class="reading-mark">
+    <div class="status-row">
+      <select id="reading-status" aria-label="Reading status">
+        <option value="unread">○ To be read</option>
+        <option value="reading">◐ Reading</option>
+        <option value="read">✓ Finished</option>
+      </select>
+      <button
+        id="favorite-button"
+        aria-label="Add story to favorites"
+        aria-pressed="false"
+      >
+        ☆
+      </button>
+    </div>
+    <div class="date-row" id="date-row" hidden>
+      <label class="sr-only" for="finished-date">
+        Finished on
+      </label>
+      <input id="finished-date" type="date" aria-label="Finished on" />
+    </div>
+  </div>
+</div>

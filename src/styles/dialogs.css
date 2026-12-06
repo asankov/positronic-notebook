@@ -1,0 +1,139 @@
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translate(-50%, 20px);
+  background: #354a3c;
+  color: var(--paper);
+  padding: 12px 19px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.2s;
+  font-size: 0.875rem;
+  z-index: 100;
+}
+.toast.visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+dialog {
+  width: min(560px, calc(100% - 32px));
+  padding: 25px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid #bec3ac;
+  border-radius: 0;
+  box-shadow: 0 8px 55px #25341d25;
+  max-height: 85dvh;
+}
+dialog::backdrop {
+  background: #26372580;
+}
+.modal-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  color: #929580;
+  font: 400 0.8rem var(--layout);
+}
+.icon-button {
+  font-family: var(--sans);
+  font-size: 1.3rem;
+}
+.modal-top button {
+  font-size: 1.3rem;
+}
+dialog h2 {
+  font-size: 1.75rem;
+  margin-bottom: 19px;
+  letter-spacing: -0.6px;
+}
+dialog p {
+  font-size: 0.875rem;
+  line-height: 1.85;
+  color: #748068;
+}
+dialog a {
+  color: #a26742;
+  text-underline-offset: 3px;
+}
+.law {
+  padding: 12px 0 18px;
+  border-bottom: 1px solid var(--rule);
+}
+.law span {
+  color: var(--orange);
+  font: 500 0.7rem var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.law p {
+  margin: 8px 0 0;
+  font-family: var(--layout);
+  font-style: normal;
+}
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin: 24px 0;
+}
+.primary-button,
+.secondary-button {
+  padding: 11px 16px;
+  border: 1px solid #aab79c;
+  font-size: 0.8rem;
+}
+.primary-button {
+  background: #354a3c;
+  color: var(--paper);
+  border-color: #354a3c;
+}
+.secondary-button {
+  color: #647458;
+}
+.fine-print {
+  font-size: 0.75rem !important;
+}
+.file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.reading-summary {
+  font: 400 0.7rem var(--mono);
+  color: #8e967c;
+  margin-top: -3px;
+  margin-bottom: 22px;
+}
+.log-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  width: 100%;
+  border-top: 1px solid var(--rule);
+  padding: 13px 0;
+  text-align: left;
+  font-size: 0.875rem;
+}
+.log-row small {
+  color: #8c967d;
+  font-size: 0.72rem;
+}
+.log-row span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.log-row .log-status {
+  font-size: 0.7rem;
+  align-self: center;
+  color: #8a6e4d;
+}
+.backup-summary {
+  border-bottom: 1px solid var(--rule);
+  padding: 12px 0;
+  font-size: 0.8rem;
+  color: #728267;
+}

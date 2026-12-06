@@ -1,21 +1,40 @@
 # The Positronic Notebook
 
-A full-screen, two-page notebook for 37 of Isaac Asimov’s robot short stories. The contents are part of the notebook itself; reading status is an inline mark on the paper. Built with HTML, CSS, and native JavaScript modules; no build step or runtime dependencies.
+A full-screen Astro notebook for Isaac Asimov’s 37 robot short stories. The contents form the left page; each story has a writing page with notes, memorable lines, questions, reading status, and favorites.
 
-## Run
+## Local development
 
-Run `npm run dev`, then open http://localhost:4173. The deployable application lives in `dist/`.
+```sh
+npm install
+npm run dev
+```
 
-## Features
+Open <http://localhost:4173>. The server binds to loopback and keeps the original port so existing notes remain available. No account or hosting service is needed. Astro requires a supported Node version; a project-local Node 22 runtime is included for npm scripts without changing your system Node.
 
-- Story index, collection search, reading filters and favorites.
-- Individual pages with separate notes, memorable lines and questions.
-- Reading status, completion dates, progress and a reading log.
-- Automatic browser local storage and validated JSON export/import.
-- Mobile layout, keyboard navigation and Three Laws reference.
+## Commands
 
-Data uses the local-storage key `positronic-notebook:v1`. Each browser/origin has its own notebook. No backend or account is required. Export a backup to move notes between browsers or site addresses.
+- `npm run dev`: local Astro server with live updates.
+- `npm run build`: generate the static site in `dist/`.
+- `npm run preview`: serve the static build locally (stop the dev server first).
+- `npm test`: validate story IDs, notebook data, and backup round trips.
+- `npm run check`: check Astro templates and project diagnostics.
+- `npm run format` / `npm run format:check`: format or check source files.
 
-`npm test` checks notebook data validation and round-trip backups. `npm run check` checks JavaScript syntax.
+## Source structure
 
-Bibliography links are available in the About dialog. The collection groups avoid duplicates; the 14 additional Complete Robot stories are listed separately from those in I, Robot and The Rest of the Robots. Share Tech Mono provides the robotic interface typography; Caveat provides handwritten notes. Both open-source fonts and their licenses are bundled in `dist/fonts/`, so the app makes no external font requests.
+- `src/pages/index.astro`: the notebook route.
+- `src/layouts/NotebookLayout.astro`: document metadata and shared styles.
+- `src/components/`: contents, writing page, editor, navigation, and dialog templates.
+- `src/scripts/`: browser controller, story index, dialogs, and backup interactions.
+- `src/lib/notebook-store.js`: pure storage schema, validation, and date helpers.
+- `src/data/stories.js`: story bibliography.
+- `src/styles/`: readable base, contents, writing, dialog, and responsive styles.
+- `public/fonts/`: bundled Share Tech Mono and Caveat fonts and licenses.
+
+Astro builds the page and bundles its browser JavaScript. No UI framework or backend is needed. `dist/`, `.astro/`, and `node_modules/` are generated and ignored.
+
+## Persistence
+
+The existing `positronic-notebook:v1` local-storage key and backup format are preserved. Notes stay in the same browser and origin. Export a JSON backup to move between browsers or site addresses, or before clearing site data. Restoring validates a backup and asks before replacing current notes.
+
+Bibliography links are in the About dialog. Collection groups avoid duplicate stories: “More from The Complete Robot” contains its 14 stories not already filed under I, Robot or The Rest of the Robots. The Complete Robot filter shows all 31 stories in that collection.

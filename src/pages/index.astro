@@ -1,0 +1,17 @@
+---
+import NotebookLayout from "../layouts/NotebookLayout.astro";
+import ContentsPage from "../components/ContentsPage.astro";
+import WritingPage from "../components/WritingPage.astro";
+import NotebookDialogs from "../components/NotebookDialogs.astro";
+---
+
+<NotebookLayout>
+  <main class="notebook" id="app">
+    <ContentsPage />
+    <WritingPage />
+  </main>
+  <NotebookDialogs />
+  <script>
+    import "../scripts/notebook.js";
+  </script>
+</NotebookLayout>

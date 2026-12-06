@@ -1,0 +1,51 @@
+<div class="note-tabs" role="tablist" aria-label="Note categories">
+  <button
+    role="tab"
+    id="tab-notes"
+    data-tab="notes"
+    aria-selected="true"
+    aria-controls="notes-panel"
+    class="active"
+  >
+    Notes
+  </button>
+  <button
+    role="tab"
+    id="tab-quotes"
+    data-tab="quotes"
+    aria-selected="false"
+    aria-controls="notes-panel"
+    tabindex="-1"
+  >
+    Memorable lines
+  </button>
+  <button
+    role="tab"
+    id="tab-questions"
+    data-tab="questions"
+    aria-selected="false"
+    aria-controls="notes-panel"
+    tabindex="-1"
+  >
+    Questions
+  </button>
+</div>
+<div
+  class="note-editor"
+  id="notes-panel"
+  role="tabpanel"
+  aria-labelledby="tab-notes"
+>
+  <textarea
+    id="notes"
+    spellcheck="true"
+    aria-label="My notes"
+    placeholder="Your thoughts on this story…"
+  ></textarea>
+</div>
+<div class="notes-meta">
+  <span id="word-count">0 words</span>
+  <span id="save-status" role="status" aria-live="polite">
+    Saved on this device
+  </span>
+</div>

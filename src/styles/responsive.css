@@ -1,0 +1,181 @@
+@media (min-width: 1500px) {
+  .notebook {
+    grid-template-columns: 340px minmax(0, 1fr);
+  }
+  .writing-page {
+    padding: 0 38px;
+  }
+  .contents-page {
+    padding-left: 29px;
+    padding-right: 29px;
+  }
+}
+@media (max-width: 1000px) {
+  .notebook {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+  .contents-page {
+    padding: 24px 20px 0;
+  }
+  .writing-page {
+    padding: 0 24px;
+  }
+  .story-header {
+    gap: 12px;
+  }
+  .status-row {
+    gap: 10px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  .reading-mark {
+    padding-top: 7px;
+  }
+  .story-header {
+    flex-wrap: wrap;
+  }
+  .reading-mark {
+    padding-top: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .date-row {
+    margin: 0;
+  }
+  .tools {
+    gap: 15px;
+  }
+  .note-tabs {
+    gap: 22px;
+  }
+  .notes-meta {
+    font-size: 0.56rem;
+  }
+  .nav-button {
+    font-size: 0.74rem;
+  }
+}
+@media (max-width: 660px) {
+  .notebook {
+    display: block;
+    min-height: 400px;
+  }
+  .contents-page {
+    display: none;
+    border: 0;
+    box-shadow: none;
+    background: none;
+    height: 100dvh;
+    padding: 22px 23px 0;
+  }
+  .contents-page:after {
+    display: none;
+  }
+  .contents-page.open {
+    display: flex;
+  }
+  .notebook:has(.contents-page.open) .writing-page {
+    display: none;
+  }
+  .writing-page {
+    height: 100dvh;
+    padding: 0 20px;
+    min-height: 400px;
+  }
+  .mobile-only {
+    display: inline-flex;
+  }
+  .contents-header #close-menu {
+    position: absolute;
+    right: 0;
+    top: 0;
+    color: #929781;
+  }
+  .page-toolbar {
+    padding: 17px 0 18px;
+    font-size: 0.75rem;
+  }
+  .story-position {
+    gap: 14px;
+  }
+  #story-number {
+    font-size: 0.56rem;
+    letter-spacing: 0.4px;
+  }
+  .tools {
+    gap: 15px;
+  }
+  .story-header {
+    padding: 4px 0 19px;
+    gap: 13px;
+  }
+  h2 {
+    font-size: 2.1rem;
+    letter-spacing: -1px;
+  }
+  .story-byline {
+    font-size: 0.8rem;
+    margin-top: 8px;
+  }
+  .status-row {
+    gap: 18px;
+  }
+  #reading-status {
+    font-size: 0.8rem;
+  }
+  .note-tabs {
+    gap: 24px;
+  }
+  .note-tabs button {
+    font-size: 0.83rem;
+    padding-bottom: 11px;
+  }
+  .note-editor textarea {
+    font-size: 1.4rem;
+  }
+  .note-editor textarea::placeholder {
+    font-size: 1.4rem;
+  }
+  .notes-meta {
+    font-size: 0.55rem;
+    height: 32px;
+  }
+  .page-footer {
+    height: 48px;
+    gap: 10px;
+  }
+  .nav-button {
+    font-size: 0.7rem;
+    max-width: 36%;
+  }
+  #page-position {
+    font-size: 0.53rem;
+  }
+  .contents-footer {
+    height: 55px;
+  }
+  .contents-header h1 {
+    font-size: 1.7rem;
+  }
+  .contents-tools {
+    padding-bottom: 18px;
+  }
+  .story-link {
+    padding-top: 11px;
+    padding-bottom: 11px;
+  }
+  .toast {
+    width: calc(100% - 32px);
+    text-align: center;
+    bottom: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
