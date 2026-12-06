@@ -1,0 +1,103 @@
+notebook-select {
+  display: block;
+  position: relative;
+  min-width: 0;
+}
+.select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 3px 0 11px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  font-size: 0.875rem;
+}
+.select-trigger::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1px solid var(--muted);
+  border-bottom: 1px solid var(--muted);
+  transform: translateY(-2px) rotate(45deg);
+  flex: none;
+}
+.select-trigger[aria-expanded="true"]::after {
+  transform: translateY(2px) rotate(225deg);
+}
+.select-menu {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  width: max-content;
+  min-width: 100%;
+  max-width: calc(100vw - 40px);
+  max-height: min(390px, 55dvh);
+  overflow-y: auto;
+  z-index: 30;
+  padding: 6px;
+  border: 1px solid #bec3ac;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 3px 5px 12px #354a3c18;
+  scrollbar-width: thin;
+  scrollbar-color: #b9bca6 transparent;
+}
+.select-menu[hidden] {
+  display: none;
+}
+.select-option {
+  position: relative;
+  padding: 9px 13px 9px 26px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.select-option[aria-selected="true"]::before {
+  content: "✓";
+  position: absolute;
+  left: 8px;
+  color: var(--orange);
+}
+.select-option.is-active {
+  outline: 1px solid #c8cdb8;
+  outline-offset: -1px;
+}
+.select-option:hover,
+.select-option.is-active {
+  background: #dce1cb80;
+}
+.select-group-label {
+  padding: 12px 13px 5px;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.reading-mark notebook-select {
+  display: inline-block;
+}
+.reading-mark .select-trigger {
+  width: auto;
+  padding: 0;
+  border: 0;
+  font-size: 0.8rem;
+  color: #92937b;
+}
+.reading-mark .select-menu {
+  left: auto;
+  right: 0;
+  min-width: 160px;
+}
+.reading-mark notebook-select[data-value="read"] .select-trigger {
+  color: #758569;
+}
+.reading-mark notebook-select[data-value="reading"] .select-trigger {
+  color: #b17b51;
+}
+
+@media (max-width: 1000px) {
+  .reading-mark .select-menu {
+    left: 0;
+    right: auto;
+  }
+}

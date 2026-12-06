@@ -124,6 +124,7 @@ function renderStory() {
   $("#story-year").textContent = story.year;
   $("#story-collection").textContent = story.collection;
   $("#reading-status").value = entry.status;
+  $("#reading-status").closest("notebook-select").refresh?.();
   $("#date-row").hidden = entry.status !== "read";
   $("#finished-date").value = entry.finishedDate;
   const favorite = $("#favorite-button");
