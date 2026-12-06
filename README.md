@@ -4,7 +4,7 @@ A full-screen, two-page notebook for 37 of Isaac Asimov’s robot short stories.
 
 ## Run
 
-Run `npm run dev`, then open http://127.0.0.1:4173. The deployable application lives in `dist/`.
+Run `npm run dev`, then open http://localhost:4173. The deployable application lives in `dist/`.
 
 ## Features
 
@@ -18,4 +18,4 @@ Data uses the local-storage key `positronic-notebook:v1`. Each browser/origin ha
 
 `npm test` checks notebook data validation and round-trip backups. `npm run check` checks JavaScript syntax.
 
-Bibliography links are available in the About dialog. The collection groups avoid duplicates; the 14 additional Complete Robot stories are listed separately from those in I, Robot and The Rest of the Robots. Google Fonts are optional; system fonts are used when offline.
+Bibliography links are available in the About dialog. The collection groups avoid duplicates; the 14 additional Complete Robot stories are listed separately from those in I, Robot and The Rest of the Robots. Share Tech Mono provides the robotic interface typography; Caveat provides handwritten notes. Both open-source fonts and their licenses are bundled in `dist/fonts/`, so the app makes no external font requests.
